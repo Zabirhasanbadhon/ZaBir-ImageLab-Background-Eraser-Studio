@@ -2,7 +2,7 @@
 
 # ✨ ZaBir - ImageLab Background Eraser Studio
 
-### AI-Powered Background Remover & Image Editor
+### Background Remover & Image Editor
 
 **Remove backgrounds. Edit images. Create something amazing.**
 
